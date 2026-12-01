@@ -4384,6 +4384,10 @@
       "sha": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
       "first_seen": "2026-11-21"
     },
+    "v10.4.1": {
+      "sha": "2a39bcff78b189a5800d31cfcf0205c7a3e8381e",
+      "first_seen": "2026-12-01"
+    },
     "v2.0.0": {
       "sha": "663d8f70829702a37fcda5d723127b0582c125e8",
       "first_seen": "2026-06-06"
@@ -5891,6 +5895,10 @@
     "v6.3.1": {
       "sha": "45666896f5d8e0f10ae255413f3a4cdd03bdc8f5",
       "first_seen": "2026-11-26"
+    },
+    "v6.3.2": {
+      "sha": "dc15517bef6b1d2dbba9c6871a971c61ecfbc08e",
+      "first_seen": "2026-12-01"
     }
   },
   "aws-actions/handle-non-labeled-issues": {
@@ -7521,6 +7529,10 @@
     "v2.1.0": {
       "sha": "aaa657c53cc69ed15683cd8a985d86663a0e1594",
       "first_seen": "2026-10-20"
+    },
+    "v2.1.1": {
+      "sha": "575b646af298d4b14a9f8cf195951166c9332ccf",
+      "first_seen": "2026-12-01"
     }
   },
   "docker/login-action": {
