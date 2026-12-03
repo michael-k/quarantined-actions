@@ -96,10 +96,10 @@ actions/attest-sbom@v4.1.0
 actions/cache@v6.1.0
 actions/checkout@v7.0.1
 actions/configure-pages@v6.0.0
-actions/create-github-app-token@v3.3.0
+actions/create-github-app-token@v3.4.0
 actions/create-release@v1.1.4
 actions/delete-package-versions@v5.0.0
-actions/dependency-review-action@v5.0.0
+actions/dependency-review-action@v5.0.1
 actions/deploy-pages@v5.0.1
 actions/download-artifact@v8.0.2
 actions/first-interaction@v3.1.0
@@ -136,10 +136,10 @@ actions/attest-sbom@c604332985a26aa8cf1bdc465b92731239ec6b9e # v4.1.0
 actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
 actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
-actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
+actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
 actions/create-release@0cb9c9b65d5d1901c1f53e5e66eaf4afd303e70e # v1.1.4
 actions/delete-package-versions@e5bc658cc4c965c472efe991f8beea3981499c55 # v5.0.0
-actions/dependency-review-action@a1d282b36b6f3519aa1f3fc636f609c47dddb294 # v5.0.0
+actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1
 actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
 actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
 actions/first-interaction@1c4688942c71f71d4f5502a26ea67c331730fa4d # v3.1.0
@@ -171,7 +171,7 @@ actions/upload-release-asset@e8f9f06c4b078e705bd2ea027f0926603fc9b4d5 # v1.0.2
 <summary><h3><code>aws-actions</code></h3></summary>
 
 ```
-aws-actions/amazon-ecr-login@v2.1.7
+aws-actions/amazon-ecr-login@v2.2.0
 aws-actions/amazon-ecs-deploy-express-service@v1.2.2
 aws-actions/amazon-ecs-deploy-task-definition@v2.6.4
 aws-actions/amazon-ecs-render-task-definition@v1.9.1
@@ -182,7 +182,7 @@ aws-actions/aws-codebuild-run-build@v1.0.19
 aws-actions/aws-continuum-run-pentest@v1.0.0
 aws-actions/aws-elasticbeanstalk-deploy@v1.1.3
 aws-actions/aws-lambda-deploy@v1.1.2
-aws-actions/aws-secretsmanager-get-secrets@v3.0.2
+aws-actions/aws-secretsmanager-get-secrets@v4.0.0
 aws-actions/cloudformation-aws-iam-policy-validator@v1.0.4
 aws-actions/codeguru-security@v1.2.2
 aws-actions/configure-aws-credentials@v6.3.0
@@ -201,7 +201,7 @@ aws-actions/vulnerability-scan-github-action-for-amazon-inspector@v1.7.0
 <summary><h3><code>aws-actions</code> (SHA-pinned)</h3></summary>
 
 ```
-aws-actions/amazon-ecr-login@03f1aad4c6c7ffd436567f42f9384779290529bd # v2.1.7
+aws-actions/amazon-ecr-login@7290e214a610b32bc0eef81748948b6d466a8783 # v2.2.0
 aws-actions/amazon-ecs-deploy-express-service@7c48a2de16441d528a3c89829831968dc1455010 # v1.2.2
 aws-actions/amazon-ecs-deploy-task-definition@a00d4d57ac0de1a99b39fe469f3d898d38717c2b # v2.6.4
 aws-actions/amazon-ecs-render-task-definition@8d79160660ad39c402a16e5fc7cd2a32e8f7d6b7 # v1.9.1
@@ -212,7 +212,7 @@ aws-actions/aws-codebuild-run-build@7e46c3fa1c1f217e26a73712796b1f78938b534b # v
 aws-actions/aws-continuum-run-pentest@1752c1469cb54edda9933d414490d04cd0cd2d10 # v1.0.0
 aws-actions/aws-elasticbeanstalk-deploy@26fdabf779d6a7607a4996513ed8d342a0734baa # v1.1.3
 aws-actions/aws-lambda-deploy@d496277188b89f0be02d7a2216fc912c0427702a # v1.1.2
-aws-actions/aws-secretsmanager-get-secrets@2297f9a879480a9e3af9b293ed15c70caf8e1c88 # v3.0.2
+aws-actions/aws-secretsmanager-get-secrets@e952bd7125c27e5be0060e50955b90a7e5addd99 # v4.0.0
 aws-actions/cloudformation-aws-iam-policy-validator@aa5ca59693ba89d200db1d2b3af4b60989627bdc # v1.0.4
 aws-actions/codeguru-security@44877802cfee29abce47f8ba12b8417d70d01a9b # v1.2.2
 aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
