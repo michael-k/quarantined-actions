@@ -234,7 +234,7 @@ aws-actions/vulnerability-scan-github-action-for-amazon-inspector@6b57bbc6000f30
 astral-sh/attest-action@v0.0.7
 astral-sh/pyx-auth-action@v0.0.11
 astral-sh/ruff-action@v4.1.0
-astral-sh/setup-uv@v10.3.3
+astral-sh/setup-uv@v10.4.0
 ```
 
 </details>
@@ -248,7 +248,7 @@ astral-sh/setup-uv@v10.3.3
 astral-sh/attest-action@39b6ce43875c196a579e31635b11aa2a2036384a # v0.0.7
 astral-sh/pyx-auth-action@79e821562a189d464bb5cca38f596780342036c3 # v0.0.11
 astral-sh/ruff-action@278981a28ce3188b1e39527901f38254bf3aac89 # v4.1.0
-astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
 ```
 
 </details>
@@ -265,7 +265,7 @@ docker/cagent-action@v1.5.5
 docker/docker-agent-action@v2.1.0
 docker/login-action@v4.8.0
 docker/metadata-action@v6.2.0
-docker/scout-action@v1.29.0
+docker/scout-action@v1.30.0
 docker/setup-buildx-action@v4.4.1
 docker/setup-compose-action@v2.4.0
 docker/setup-docker-action@v5.7.0
@@ -286,7 +286,7 @@ docker/cagent-action@367a30ddb41e0156459d03750f508eac03f3c38a # v1.5.5
 docker/docker-agent-action@aaa657c53cc69ed15683cd8a985d86663a0e1594 # v2.1.0
 docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
 docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6.2.0
-docker/scout-action@e7e2a72bf1485d10a58f30696b6c513b261ce4fa # v1.29.0
+docker/scout-action@b265cd48f8a1451d2680815b3e8dc4ed65ee16e7 # v1.30.0
 docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
 docker/setup-compose-action@54042514f505b273907334ae2b9cdbb9a0213c1a # v2.4.0
 docker/setup-docker-action@3f1ab1ab0e29231562e4db4ca600c1a49653bac6 # v5.7.0
@@ -396,7 +396,7 @@ Azure/data-factory-export-action@v1.2.1
 Azure/data-factory-validate-action@v1.1.6
 Azure/deployment-what-if-action@v1.0.0
 Azure/k8s-bake@v4.1.1
-Azure/k8s-create-secret@v6.0.1
+Azure/k8s-create-secret@v6.0.2
 Azure/k8s-deploy@v7.0.1
 Azure/k8s-lint@v4.1.0
 Azure/k8s-set-context@v5.0.2
@@ -423,7 +423,7 @@ Azure/data-factory-export-action@64109498d635d1ad6b6d78bdae3c1460c8d42d06 # v1.2
 Azure/data-factory-validate-action@1a1e93960902bd7de128c22b985fb6256988af4b # v1.1.6
 Azure/deployment-what-if-action@7caef615e35c10abe2d2dd2ec811071697e9d723 # v1.0.0
 Azure/k8s-bake@bf8bfd33b007edea820fe80983239bca24012239 # v4.1.1
-Azure/k8s-create-secret@ba774cded95cc0d795806a986fecd1205a6c2320 # v6.0.1
+Azure/k8s-create-secret@39b454ea37d7846d278306e9de84e870e88a5aff # v6.0.2
 Azure/k8s-deploy@bf1ec05e1d736ac4ac70bae889d3ec48c79e2213 # v7.0.1
 Azure/k8s-lint@6a0796029c4d61b43d9e229a6e39c9897a9fb558 # v4.1.0
 Azure/k8s-set-context@5f008dfddbbc9df61ba40a7aaa912c6033ba62fc # v5.0.2
