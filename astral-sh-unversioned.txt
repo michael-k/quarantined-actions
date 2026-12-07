@@ -15,6 +15,7 @@ astral-sh/docs
 astral-sh/docstring-adder
 astral-sh/ecosystem-analyzer
 astral-sh/futzed-wheels
+astral-sh/git-build
 astral-sh/github-actions
 astral-sh/hawk
 astral-sh/image
@@ -22,6 +23,7 @@ astral-sh/lean_string
 astral-sh/lfs-cowsay
 astral-sh/llvm-build
 astral-sh/lsp-types
+astral-sh/maturin-action
 astral-sh/mirror
 astral-sh/multiplay
 astral-sh/mypy_primer
@@ -32,6 +34,7 @@ astral-sh/pypi-auth-test-proxy
 astral-sh/python-build-standalone
 astral-sh/pyx-docs-mirror
 astral-sh/renovate-config
+astral-sh/ruff-dev
 astral-sh/ruff-issue-template-test
 astral-sh/ruff-vscode
 astral-sh/rust-sdks
