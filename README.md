@@ -185,7 +185,7 @@ aws-actions/aws-lambda-deploy@v1.1.2
 aws-actions/aws-secretsmanager-get-secrets@v4.0.0
 aws-actions/cloudformation-aws-iam-policy-validator@v1.0.4
 aws-actions/codeguru-security@v1.2.2
-aws-actions/configure-aws-credentials@v6.3.1
+aws-actions/configure-aws-credentials@v6.3.2
 aws-actions/handle-non-labeled-issues@v1.0.1
 aws-actions/stale-issue-cleanup@v7.1.1
 aws-actions/sustainability-scanner@v1.5.0
@@ -215,7 +215,7 @@ aws-actions/aws-lambda-deploy@d496277188b89f0be02d7a2216fc912c0427702a # v1.1.2
 aws-actions/aws-secretsmanager-get-secrets@e952bd7125c27e5be0060e50955b90a7e5addd99 # v4.0.0
 aws-actions/cloudformation-aws-iam-policy-validator@aa5ca59693ba89d200db1d2b3af4b60989627bdc # v1.0.4
 aws-actions/codeguru-security@44877802cfee29abce47f8ba12b8417d70d01a9b # v1.2.2
-aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
+aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
 aws-actions/handle-non-labeled-issues@d6b11a820a09b58180471df5be076df19f05b9dd # v1.0.1
 aws-actions/stale-issue-cleanup@0604f2edf84a3a66bc0dfb4a30eb07814cbdf440 # v7.1.1
 aws-actions/sustainability-scanner@f29275aa264da97e6e1f1cda9502554739e91ad9 # v1.5.0
@@ -234,7 +234,7 @@ aws-actions/vulnerability-scan-github-action-for-amazon-inspector@6b57bbc6000f30
 astral-sh/attest-action@v0.0.7
 astral-sh/pyx-auth-action@v0.0.11
 astral-sh/ruff-action@v4.1.0
-astral-sh/setup-uv@v10.4.0
+astral-sh/setup-uv@v10.4.1
 ```
 
 </details>
@@ -248,7 +248,7 @@ astral-sh/setup-uv@v10.4.0
 astral-sh/attest-action@39b6ce43875c196a579e31635b11aa2a2036384a # v0.0.7
 astral-sh/pyx-auth-action@79e821562a189d464bb5cca38f596780342036c3 # v0.0.11
 astral-sh/ruff-action@278981a28ce3188b1e39527901f38254bf3aac89 # v4.1.0
-astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
 ```
 
 </details>
@@ -262,7 +262,7 @@ astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
 docker/bake-action@v7.5.0
 docker/build-push-action@v7.4.0
 docker/cagent-action@v1.5.5
-docker/docker-agent-action@v2.1.0
+docker/docker-agent-action@v2.1.1
 docker/login-action@v4.8.0
 docker/metadata-action@v6.2.0
 docker/scout-action@v1.30.0
@@ -283,7 +283,7 @@ docker/setup-qemu-action@v4.4.0
 docker/bake-action@59cb1203cd42bcefd40a1b6d73b589e48c86040e # v7.5.0
 docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
 docker/cagent-action@367a30ddb41e0156459d03750f508eac03f3c38a # v1.5.5
-docker/docker-agent-action@aaa657c53cc69ed15683cd8a985d86663a0e1594 # v2.1.0
+docker/docker-agent-action@575b646af298d4b14a9f8cf195951166c9332ccf # v2.1.1
 docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
 docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6.2.0
 docker/scout-action@b265cd48f8a1451d2680815b3e8dc4ed65ee16e7 # v1.30.0

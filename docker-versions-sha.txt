@@ -1,7 +1,7 @@
 docker/bake-action@59cb1203cd42bcefd40a1b6d73b589e48c86040e # v7.5.0
 docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc # v7.4.0
 docker/cagent-action@367a30ddb41e0156459d03750f508eac03f3c38a # v1.5.5
-docker/docker-agent-action@aaa657c53cc69ed15683cd8a985d86663a0e1594 # v2.1.0
+docker/docker-agent-action@575b646af298d4b14a9f8cf195951166c9332ccf # v2.1.1
 docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
 docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6.2.0
 docker/scout-action@b265cd48f8a1451d2680815b3e8dc4ed65ee16e7 # v1.30.0

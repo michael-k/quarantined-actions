@@ -5311,6 +5311,10 @@
     "v1.2.1": {
       "sha": "3ad2bc7d604dc6853b503f18ad4d5495dcf4ee08",
       "first_seen": "2026-08-28"
+    },
+    "v1.3.0": {
+      "sha": "99fb9e1c6a397e010417499acbb8eb80711b9f56",
+      "first_seen": "2026-12-16"
     }
   },
   "aws-actions/aws-cloudformation-github-deploy": {
@@ -5931,6 +5935,10 @@
     "v6.3.2": {
       "sha": "dc15517bef6b1d2dbba9c6871a971c61ecfbc08e",
       "first_seen": "2026-12-01"
+    },
+    "v6.3.3": {
+      "sha": "789683517d297d8e6dae7a179e3ab5483a61a739",
+      "first_seen": "2026-12-16"
     }
   },
   "aws-actions/handle-non-labeled-issues": {
@@ -8613,6 +8621,10 @@
     "v5.7.0": {
       "sha": "3f1ab1ab0e29231562e4db4ca600c1a49653bac6",
       "first_seen": "2026-11-06"
+    },
+    "v5.8.0": {
+      "sha": "73d4724fbf5a35e09681793722cf06186c27f833",
+      "first_seen": "2026-12-16"
     }
   },
   "docker/setup-qemu-action": {
