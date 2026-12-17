@@ -4145,6 +4145,10 @@
     "v5.0.0": {
       "sha": "fc324d3547104276b827a68afc52ff2a11cc49c9",
       "first_seen": "2000-01-01"
+    },
+    "v5.0.1": {
+      "sha": "184611a949513b20f61dfa428290541c8711cfdf",
+      "first_seen": "2026-12-17"
     }
   },
   "actions/upload-release-asset": {
@@ -5369,6 +5373,10 @@
     "v2.4.0": {
       "sha": "e40de524156c37ca61b7bad194756c01452188fc",
       "first_seen": "2026-12-14"
+    },
+    "v2.5.0": {
+      "sha": "1d685da2b68ca2573123a1dbdf23755b7d6fc9a4",
+      "first_seen": "2026-12-17"
     }
   },
   "aws-actions/aws-codebuild-run-build": {
