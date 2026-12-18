@@ -234,7 +234,7 @@ aws-actions/vulnerability-scan-github-action-for-amazon-inspector@6b57bbc6000f30
 astral-sh/attest-action@v0.0.7
 astral-sh/pyx-auth-action@v0.0.11
 astral-sh/ruff-action@v4.1.0
-astral-sh/setup-uv@v10.4.1
+astral-sh/setup-uv@v10.4.2
 ```
 
 </details>
@@ -248,7 +248,7 @@ astral-sh/setup-uv@v10.4.1
 astral-sh/attest-action@39b6ce43875c196a579e31635b11aa2a2036384a # v0.0.7
 astral-sh/pyx-auth-action@79e821562a189d464bb5cca38f596780342036c3 # v0.0.11
 astral-sh/ruff-action@278981a28ce3188b1e39527901f38254bf3aac89 # v4.1.0
-astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
+astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
 ```
 
 </details>

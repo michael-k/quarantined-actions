@@ -5557,6 +5557,10 @@
     "v1.1.2": {
       "sha": "d496277188b89f0be02d7a2216fc912c0427702a",
       "first_seen": "2000-01-01"
+    },
+    "v1.2.0": {
+      "sha": "7e433b7373c0aa43cf2ca1bd32b3f670e60c5759",
+      "first_seen": "2026-12-18"
     }
   },
   "aws-actions/aws-secretsmanager-get-secrets": {
