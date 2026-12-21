@@ -6536,6 +6536,10 @@
       "sha": "7184910d9eb2b1c5e48f7073824a90609bb9b6d6",
       "first_seen": "2026-08-04"
     },
+    "v2.3.2": {
+      "sha": "514eba5804f0f7e4d1ff10eb33856fe14bc5f3f2",
+      "first_seen": "2026-12-21"
+    },
     "v3.0.0": {
       "sha": "532459ea530d8321f2fb9bb10d1e0bcf23869a43",
       "first_seen": "2000-01-01"
@@ -6551,6 +6555,10 @@
     "v3.1.0": {
       "sha": "a641126d1b8aa4d1fa005f4f92df94a3a4c4c906",
       "first_seen": "2026-09-10"
+    },
+    "v3.1.1": {
+      "sha": "dd104cccd42cbd608de2c6d3d0c5822097a29b4e",
+      "first_seen": "2026-12-21"
     }
   },
   "Azure/setup-helm": {
