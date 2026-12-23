@@ -5299,6 +5299,10 @@
     "v1.9.1": {
       "sha": "8d79160660ad39c402a16e5fc7cd2a32e8f7d6b7",
       "first_seen": "2026-10-06"
+    },
+    "v1.9.2": {
+      "sha": "312c0ac6c469114106a46ec75c89d84f232c0ddc",
+      "first_seen": "2026-12-23"
     }
   },
   "aws-actions/amazon-eks-fargate": {
