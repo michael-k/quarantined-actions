@@ -171,7 +171,7 @@ actions/upload-release-asset@e8f9f06c4b078e705bd2ea027f0926603fc9b4d5 # v1.0.2
 <summary><h3><code>aws-actions</code></h3></summary>
 
 ```
-aws-actions/amazon-ecr-login@v2.2.0
+aws-actions/amazon-ecr-login@v2.2.1
 aws-actions/amazon-ecs-deploy-express-service@v1.2.2
 aws-actions/amazon-ecs-deploy-task-definition@v2.6.4
 aws-actions/amazon-ecs-render-task-definition@v1.9.1
@@ -182,7 +182,7 @@ aws-actions/aws-codebuild-run-build@v1.0.19
 aws-actions/aws-continuum-run-pentest@v1.0.0
 aws-actions/aws-elasticbeanstalk-deploy@v1.1.4
 aws-actions/aws-lambda-deploy@v1.1.2
-aws-actions/aws-secretsmanager-get-secrets@v4.0.0
+aws-actions/aws-secretsmanager-get-secrets@v4.0.1
 aws-actions/cloudformation-aws-iam-policy-validator@v1.0.4
 aws-actions/codeguru-security@v1.2.2
 aws-actions/configure-aws-credentials@v6.3.2
@@ -201,7 +201,7 @@ aws-actions/vulnerability-scan-github-action-for-amazon-inspector@v1.7.0
 <summary><h3><code>aws-actions</code> (SHA-pinned)</h3></summary>
 
 ```
-aws-actions/amazon-ecr-login@7290e214a610b32bc0eef81748948b6d466a8783 # v2.2.0
+aws-actions/amazon-ecr-login@4e2d8e39d7a39068ab482ed3757ebcfbe06f5e47 # v2.2.1
 aws-actions/amazon-ecs-deploy-express-service@7c48a2de16441d528a3c89829831968dc1455010 # v1.2.2
 aws-actions/amazon-ecs-deploy-task-definition@a00d4d57ac0de1a99b39fe469f3d898d38717c2b # v2.6.4
 aws-actions/amazon-ecs-render-task-definition@8d79160660ad39c402a16e5fc7cd2a32e8f7d6b7 # v1.9.1
@@ -212,7 +212,7 @@ aws-actions/aws-codebuild-run-build@7e46c3fa1c1f217e26a73712796b1f78938b534b # v
 aws-actions/aws-continuum-run-pentest@1752c1469cb54edda9933d414490d04cd0cd2d10 # v1.0.0
 aws-actions/aws-elasticbeanstalk-deploy@7d3bb912b1d197f7a38fab228a48f547045144bb # v1.1.4
 aws-actions/aws-lambda-deploy@d496277188b89f0be02d7a2216fc912c0427702a # v1.1.2
-aws-actions/aws-secretsmanager-get-secrets@e952bd7125c27e5be0060e50955b90a7e5addd99 # v4.0.0
+aws-actions/aws-secretsmanager-get-secrets@bead814eeb03652a37ff9666716466c9148f14c5 # v4.0.1
 aws-actions/cloudformation-aws-iam-policy-validator@aa5ca59693ba89d200db1d2b3af4b60989627bdc # v1.0.4
 aws-actions/codeguru-security@44877802cfee29abce47f8ba12b8417d70d01a9b # v1.2.2
 aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
