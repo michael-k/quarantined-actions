@@ -176,7 +176,7 @@ aws-actions/amazon-ecs-deploy-express-service@v1.2.2
 aws-actions/amazon-ecs-deploy-task-definition@v2.6.4
 aws-actions/amazon-ecs-render-task-definition@v1.9.1
 aws-actions/amazon-eks-fargate@v0.1.1
-aws-actions/application-observability-for-aws@v1.2.1
+aws-actions/application-observability-for-aws@v1.3.0
 aws-actions/aws-cloudformation-github-deploy@v2.4.0
 aws-actions/aws-codebuild-run-build@v1.0.19
 aws-actions/aws-continuum-run-pentest@v1.0.0
@@ -185,7 +185,7 @@ aws-actions/aws-lambda-deploy@v1.1.2
 aws-actions/aws-secretsmanager-get-secrets@v4.0.1
 aws-actions/cloudformation-aws-iam-policy-validator@v1.0.4
 aws-actions/codeguru-security@v1.2.2
-aws-actions/configure-aws-credentials@v6.3.2
+aws-actions/configure-aws-credentials@v6.3.3
 aws-actions/handle-non-labeled-issues@v1.0.1
 aws-actions/stale-issue-cleanup@v7.1.1
 aws-actions/sustainability-scanner@v1.5.0
@@ -206,7 +206,7 @@ aws-actions/amazon-ecs-deploy-express-service@7c48a2de16441d528a3c89829831968dc1
 aws-actions/amazon-ecs-deploy-task-definition@a00d4d57ac0de1a99b39fe469f3d898d38717c2b # v2.6.4
 aws-actions/amazon-ecs-render-task-definition@8d79160660ad39c402a16e5fc7cd2a32e8f7d6b7 # v1.9.1
 aws-actions/amazon-eks-fargate@fa91b1ce6e342eb17a1d57df976506d02f074640 # v0.1.1
-aws-actions/application-observability-for-aws@3ad2bc7d604dc6853b503f18ad4d5495dcf4ee08 # v1.2.1
+aws-actions/application-observability-for-aws@99fb9e1c6a397e010417499acbb8eb80711b9f56 # v1.3.0
 aws-actions/aws-cloudformation-github-deploy@e40de524156c37ca61b7bad194756c01452188fc # v2.4.0
 aws-actions/aws-codebuild-run-build@7e46c3fa1c1f217e26a73712796b1f78938b534b # v1.0.19
 aws-actions/aws-continuum-run-pentest@1752c1469cb54edda9933d414490d04cd0cd2d10 # v1.0.0
@@ -215,7 +215,7 @@ aws-actions/aws-lambda-deploy@d496277188b89f0be02d7a2216fc912c0427702a # v1.1.2
 aws-actions/aws-secretsmanager-get-secrets@bead814eeb03652a37ff9666716466c9148f14c5 # v4.0.1
 aws-actions/cloudformation-aws-iam-policy-validator@aa5ca59693ba89d200db1d2b3af4b60989627bdc # v1.0.4
 aws-actions/codeguru-security@44877802cfee29abce47f8ba12b8417d70d01a9b # v1.2.2
-aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
+aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
 aws-actions/handle-non-labeled-issues@d6b11a820a09b58180471df5be076df19f05b9dd # v1.0.1
 aws-actions/stale-issue-cleanup@0604f2edf84a3a66bc0dfb4a30eb07814cbdf440 # v7.1.1
 aws-actions/sustainability-scanner@f29275aa264da97e6e1f1cda9502554739e91ad9 # v1.5.0
@@ -268,7 +268,7 @@ docker/metadata-action@v6.2.0
 docker/scout-action@v1.30.0
 docker/setup-buildx-action@v4.4.1
 docker/setup-compose-action@v2.4.0
-docker/setup-docker-action@v5.7.0
+docker/setup-docker-action@v5.8.0
 docker/setup-qemu-action@v4.4.0
 ```
 
@@ -289,7 +289,7 @@ docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6.2.0
 docker/scout-action@b265cd48f8a1451d2680815b3e8dc4ed65ee16e7 # v1.30.0
 docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
 docker/setup-compose-action@54042514f505b273907334ae2b9cdbb9a0213c1a # v2.4.0
-docker/setup-docker-action@3f1ab1ab0e29231562e4db4ca600c1a49653bac6 # v5.7.0
+docker/setup-docker-action@73d4724fbf5a35e09681793722cf06186c27f833 # v5.8.0
 docker/setup-qemu-action@99012661954931238ded8c8b007157a8430204e1 # v4.4.0
 ```
 

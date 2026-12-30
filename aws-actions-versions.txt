@@ -3,7 +3,7 @@ aws-actions/amazon-ecs-deploy-express-service@v1.2.2
 aws-actions/amazon-ecs-deploy-task-definition@v2.6.4
 aws-actions/amazon-ecs-render-task-definition@v1.9.1
 aws-actions/amazon-eks-fargate@v0.1.1
-aws-actions/application-observability-for-aws@v1.2.1
+aws-actions/application-observability-for-aws@v1.3.0
 aws-actions/aws-cloudformation-github-deploy@v2.4.0
 aws-actions/aws-codebuild-run-build@v1.0.19
 aws-actions/aws-continuum-run-pentest@v1.0.0
@@ -12,7 +12,7 @@ aws-actions/aws-lambda-deploy@v1.1.2
 aws-actions/aws-secretsmanager-get-secrets@v4.0.1
 aws-actions/cloudformation-aws-iam-policy-validator@v1.0.4
 aws-actions/codeguru-security@v1.2.2
-aws-actions/configure-aws-credentials@v6.3.2
+aws-actions/configure-aws-credentials@v6.3.3
 aws-actions/handle-non-labeled-issues@v1.0.1
 aws-actions/stale-issue-cleanup@v7.1.1
 aws-actions/sustainability-scanner@v1.5.0
