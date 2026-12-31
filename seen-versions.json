@@ -5393,6 +5393,10 @@
     "v2.5.0": {
       "sha": "1d685da2b68ca2573123a1dbdf23755b7d6fc9a4",
       "first_seen": "2026-12-17"
+    },
+    "v2.5.1": {
+      "sha": "9e73bd1fa0b5a22d185534aac5f416596a461e81",
+      "first_seen": "2026-12-31"
     }
   },
   "aws-actions/aws-codebuild-run-build": {
