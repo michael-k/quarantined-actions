@@ -96,7 +96,7 @@ actions/attest-sbom@v4.1.0
 actions/cache@v6.1.0
 actions/checkout@v7.0.1
 actions/configure-pages@v6.0.0
-actions/create-github-app-token@v3.4.0
+actions/create-github-app-token@v3.5.0
 actions/create-release@v1.1.4
 actions/delete-package-versions@v5.0.0
 actions/dependency-review-action@v5.0.1
@@ -136,7 +136,7 @@ actions/attest-sbom@c604332985a26aa8cf1bdc465b92731239ec6b9e # v4.1.0
 actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
 actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
-actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
 actions/create-release@0cb9c9b65d5d1901c1f53e5e66eaf4afd303e70e # v1.1.4
 actions/delete-package-versions@e5bc658cc4c965c472efe991f8beea3981499c55 # v5.0.0
 actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1
@@ -172,7 +172,7 @@ actions/upload-release-asset@e8f9f06c4b078e705bd2ea027f0926603fc9b4d5 # v1.0.2
 
 ```
 aws-actions/amazon-ecr-login@v2.2.1
-aws-actions/amazon-ecs-deploy-express-service@v1.2.2
+aws-actions/amazon-ecs-deploy-express-service@v1.3.0
 aws-actions/amazon-ecs-deploy-task-definition@v2.6.4
 aws-actions/amazon-ecs-render-task-definition@v1.9.1
 aws-actions/amazon-eks-fargate@v0.1.1
@@ -202,7 +202,7 @@ aws-actions/vulnerability-scan-github-action-for-amazon-inspector@v1.7.0
 
 ```
 aws-actions/amazon-ecr-login@4e2d8e39d7a39068ab482ed3757ebcfbe06f5e47 # v2.2.1
-aws-actions/amazon-ecs-deploy-express-service@7c48a2de16441d528a3c89829831968dc1455010 # v1.2.2
+aws-actions/amazon-ecs-deploy-express-service@fac9328e4cb23fdf572526b66626700cae2dfa39 # v1.3.0
 aws-actions/amazon-ecs-deploy-task-definition@a00d4d57ac0de1a99b39fe469f3d898d38717c2b # v2.6.4
 aws-actions/amazon-ecs-render-task-definition@8d79160660ad39c402a16e5fc7cd2a32e8f7d6b7 # v1.9.1
 aws-actions/amazon-eks-fargate@fa91b1ce6e342eb17a1d57df976506d02f074640 # v0.1.1
@@ -302,7 +302,7 @@ docker/setup-qemu-action@99012661954931238ded8c8b007157a8430204e1 # v4.4.0
 
 ```
 google-github-actions/analyze-code-security-scc@v1.0.0
-google-github-actions/auth@v3.0.0
+google-github-actions/auth@v3.1.0
 google-github-actions/create-cloud-deploy-release@v2.0.0
 google-github-actions/deploy-appengine@v3.0.1
 google-github-actions/deploy-cloud-functions@v4.0.0
@@ -317,7 +317,7 @@ google-github-actions/send-google-chat-webhook@v0.0.4
 google-github-actions/setup-gcloud@v3.0.1
 google-github-actions/ssh-compute@v2.0.0
 google-github-actions/test-action@v2.0.1
-google-github-actions/upload-cloud-storage@v3.0.0
+google-github-actions/upload-cloud-storage@v4.0.0
 ```
 
 </details>
@@ -329,7 +329,7 @@ google-github-actions/upload-cloud-storage@v3.0.0
 
 ```
 google-github-actions/analyze-code-security-scc@b48efb29dbbaabe3d2400d0ad221481100fc83b9 # v1.0.0
-google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3.0.0
+google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3.1.0
 google-github-actions/create-cloud-deploy-release@0da6d9c5a288abb58ad78385750dea3ca8c7dcdb # v2.0.0
 google-github-actions/deploy-appengine@54d5fc7167ec790eb0233905e3cef384221b4619 # v3.0.1
 google-github-actions/deploy-cloud-functions@ab10d6b9be21630aafc15ced4c464c16cd6640d6 # v4.0.0
@@ -344,7 +344,7 @@ google-github-actions/send-google-chat-webhook@21736222f072d3b7f252ea778ff7098d7
 google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
 google-github-actions/ssh-compute@907d824cb3cb1630ddd72c032f8c64be474b4117 # v2.0.0
 google-github-actions/test-action@095c7b07bb9ebfd6deeb8bebba2372550a944c15 # v2.0.1
-google-github-actions/upload-cloud-storage@6397bd7208e18d13ba2619ee21b9873edc94427a # v3.0.0
+google-github-actions/upload-cloud-storage@7098b6aca19d2b43620ba38a5c29b610ac159702 # v4.0.0
 ```
 
 </details>

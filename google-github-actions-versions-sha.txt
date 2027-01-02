@@ -1,5 +1,5 @@
 google-github-actions/analyze-code-security-scc@b48efb29dbbaabe3d2400d0ad221481100fc83b9 # v1.0.0
-google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3.0.0
+google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3.1.0
 google-github-actions/create-cloud-deploy-release@0da6d9c5a288abb58ad78385750dea3ca8c7dcdb # v2.0.0
 google-github-actions/deploy-appengine@54d5fc7167ec790eb0233905e3cef384221b4619 # v3.0.1
 google-github-actions/deploy-cloud-functions@ab10d6b9be21630aafc15ced4c464c16cd6640d6 # v4.0.0
@@ -14,4 +14,4 @@ google-github-actions/send-google-chat-webhook@21736222f072d3b7f252ea778ff7098d7
 google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
 google-github-actions/ssh-compute@907d824cb3cb1630ddd72c032f8c64be474b4117 # v2.0.0
 google-github-actions/test-action@095c7b07bb9ebfd6deeb8bebba2372550a944c15 # v2.0.1
-google-github-actions/upload-cloud-storage@6397bd7208e18d13ba2619ee21b9873edc94427a # v3.0.0
+google-github-actions/upload-cloud-storage@7098b6aca19d2b43620ba38a5c29b610ac159702 # v4.0.0

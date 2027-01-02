@@ -1,5 +1,5 @@
 aws-actions/amazon-ecr-login@v2.2.1
-aws-actions/amazon-ecs-deploy-express-service@v1.2.2
+aws-actions/amazon-ecs-deploy-express-service@v1.3.0
 aws-actions/amazon-ecs-deploy-task-definition@v2.6.4
 aws-actions/amazon-ecs-render-task-definition@v1.9.1
 aws-actions/amazon-eks-fargate@v0.1.1
